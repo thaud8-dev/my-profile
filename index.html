@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>프로필 홈페이지</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">PORTFOLIO.</div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">About</a></li>
+                <li><a href="major.html">Major & Career</a></li>
+                <li><a href="timetable.html">Timetable</a></li>
+                <li><a href="signup.html">Sign Up</a></li>
+                <!-- 본인 학교 홈페이지 주소로 수정하세요 -->
+                <li><a href="https://www.hansung.ac.kr/hansung/index.do" target="_blank">University ↗</a></li>
+            </ul>
+        </nav>
+        <button id="theme-toggle">DARK MODE</button>
+    </header>
+
+    <main>
+        <div class="editorial-grid">
+            <!-- 1단(왼쪽): 사진 + 인사말 + 이름 -->
+            <div class="col-left">
+                <img src="profile.png" alt="프로필 사진" id="my-photo" class="profile-img">
+                
+                <p class="hero-greeting">
+                    안녕하세요.<br>
+                    한성대학교 <strong>김소명</strong>입니다.
+                </p>
+
+                <div class="hero-name">
+                    김소명 <span>/ Kim somyung</span>
+                </div>
+
+                <p class="hero-bio">
+                    웹 프로그래밍과 감각적인 사용자 경험(UX) 설계에 관심이 많습니다. 
+                    배운 기술을 바탕으로 직접 결과물을 만들어내는 과정을 즐기며, 
+                    단순하면서도 본질에 충실한 웹을 구현하고자 합니다.
+                </p>
+            </div>
+
+            <!-- 2단(가운데): 기본정보 + 학력 + 강점/관심사 -->
+            <div class="col-mid">
+                <div class="info-block">
+                    <h2 class="section-title">Introduce</h2>
+                    <ul class="info-list">
+                        <li><span class="year">학번</span> 2405007</li>
+                        <li><span class="year">생년월일</span> 2002. 08. 24</li>
+                        <li><span class="year">연락처</span> 010-4627-6537</li>
+                        <li><span class="year">이메일</span> thaud8@hansung.ac.kr</li>
+                    </ul>
+                </div>
+
+                <div class="info-block">
+                    <h2 class="section-title">Education</h2>
+                    <ul class="info-list">
+                        <li><span class="year">2026 </span> 한성대학교 ICT융합디자인학과 및 AI소프트웨어학과 복수전공 재학</li>
+                        <li><span class="year">2021</span> 경기기계고등학교 졸업</li>
+                    </ul>
+                </div>
+
+                <div class="info-block">
+                    <h2 class="section-title">Interests & Keywords</h2>
+                    <div class="tag-list">
+                        <span>#디자인</span>
+                        <span>#웹프로그래밍</span>
+                        <span>#AI활용</span>
+                        <span>#꼼꼼함</span>
+                        <span>#꾸준함</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3단(오른쪽): 활동 + 기술 + 자격/목표 -->
+            <div class="col-right">
+                <div class="info-block">
+                    <h2 class="section-title">Activity</h2>
+                    <ul class="info-list">
+                        <li><span class="year">2026. 08 ~ 현재</span> 더 스윙 SWAP 서비스 엔지니어 재직중 </li>
+                        <li><span class="year">2026. 03</span> 유디임팩트 Culture Cell PM </li>
+                        <li><span class="year">2025. 07</span> 혜화 카페 시원한산책 창업</li>
+                    </ul>
+                </div>
+
+                <div class="info-block">
+                    <h2 class="section-title">Skills</h2>
+                    <ul class="info-list">
+                        <li>HTML5 / CSS3</li>
+                        <li>JavaScript (ES6+)</li>
+                        <li>일러스트</li>
+                        <li>Figma / UI Prototyping</li>
+                    </ul>
+                </div>
+
+                <div class="info-block">
+                    <h2 class="section-title">Certificate</h2>
+                    <ul class="info-list">
+                        <li><span class="year">2025. 01</span> 운전면허 2종 보통</li>
+                        <li><span class="year">2021. 11</span> 전기전자기능사</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        © 2026 김소명(2405007). All rights reserved.
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

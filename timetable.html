@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>시간표 - 김소명</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo"><strong>PORTFOLIO.</strong></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">About</a></li>
+                <li><a href="major.html">Major & Career</a></li>
+                <li><a href="timetable.html" class="active">Timetable</a></li>
+                <li><a href="signup.html">Sign Up</a></li>
+                <li><a href="https://www.hansung.ac.kr/hansung/index.do" target="_blank">University ↗</a></li>
+            </ul>
+        </nav>
+        <button id="theme-toggle">DARK MODE</button>
+    </header>
+
+    <main>
+        <section class="page-section">
+            <div class="page-header">
+                <h1>2026학년도 2학기 수업 시간표</h1>
+            </div>
+            
+            <!-- JS change 이벤트 연동 드롭다운 -->
+            <div style="margin-bottom: 1.2rem;">
+                <label for="day-filter"><strong>요일별 수업 강조 보기: </strong></label>
+                <select id="day-filter" style="padding: 0.4rem;">
+                    <option value="all">전체 보기</option>
+                    <option value="mon">월요일</option>
+                    <option value="tue">화요일</option>
+                    <option value="wed">수요일</option>
+                    <option value="thu">목요일</option>
+                    <option value="fri">금요일</option>
+                    <option value="sat">토요일</option>
+                </select>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>교시 (시간)</th>
+                        <th>월</th>
+                        <th>화</th>
+                        <th>수</th>
+                        <th>목</th>
+                        <th>금</th>
+                        <th>토</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1교시 (09:00 ~ 10:00)</td>
+                        <td data-day="mon"></td>
+                        <td data-day="tue"></td>
+                        <td data-day="wed"></td>
+                        <td data-day="thu"></td>
+                        <td data-day="fri"></td>
+                        <td data-day="sat">웹프레임워크</td>
+                    </tr>
+                    <tr>
+                        <td>2교시 (10:30 ~ 12:00)</td>
+                        <td data-day="mon"></td>
+                        <td data-day="tue"></td>
+                        <td data-day="wed"></td>
+                        <td data-day="thu"></td>
+                        <td data-day="fri"></td>
+                        <td data-day="sat"></td>
+                    </tr>
+                    <tr>
+                        <td>3교시 (13:00 ~ 14:30)</td>
+                        <td data-day="mon"></td>
+                        <td data-day="tue"></td>
+                        <td data-day="wed"></td>
+                        <td data-day="thu"></td>
+                        <td data-day="fri"></td>
+                        <td data-day="sat"></td>
+                    </tr>
+                    <tr>
+                        <td>4교시 (14:30 ~ 16:00)</td>
+                        <td data-day="mon"></td>
+                        <td data-day="tue"></td>
+                        <td data-day="wed"></td>
+                        <td data-day="thu"></td>
+                        <td data-day="fri"></td>
+                        <td data-day="sat"></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <!-- 추가된 안내 멘트 -->
+            <p style="margin-top: 1.5rem; padding: 1rem 1.2rem; border-left: 3px solid var(--text-main); background-color: var(--hover-bg); font-size: 0.92rem; color: var(--text-sub);">
+                ※ 토요일 오프라인(웹프레임워크) 강의를 제외한 나머지 수강 과목들은 <strong>100% 온라인 수업</strong>으로 진행됩니다.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        © 2026 김소명 (2405007). All rights reserved.
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

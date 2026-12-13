@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - 김소명</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">PORTFOLIO.</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">About</a></li>
+                <li><a href="major.html">Major & Career</a></li>
+                <li><a href="timetable.html">Timetable</a></li>
+                <li><a href="signup.html" class="active">Sign Up</a></li>
+                <li><a href="https://www.hansung.ac.kr/hansung/index.do" target="_blank">University ↗</a></li>
+            </ul>
+        </nav>
+        <button id="theme-toggle">DARK MODE</button>
+    </header>
+
+    <main>
+        <section class="page-section">
+            <div class="page-header">
+                <h1>Sign Up</h1>
+            </div>
+
+            <form id="signup-form">
+                <div class="form-group">
+                    <label for="userid">아이디</label>
+                    <input type="text" id="userid" name="userid" placeholder="영문/숫자 4자 이상" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="userpw">비밀번호</label>
+                    <input type="password" id="userpw" name="userpw" placeholder="비밀번호 입력" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="useremail">이메일</label>
+                    <input type="email" id="useremail" name="useremail" placeholder="example@hansung.ac.kr" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="birthdate">생년월일</label>
+                    <input type="date" id="birthdate" name="birthdate" required>
+                </div>
+
+                <div class="form-group inline-options">
+                    <label>성별</label>
+                    <label><input type="radio" name="gender" value="M" checked> 남성</label>
+                    <label><input type="radio" name="gender" value="F"> 여성</label>
+                </div>
+
+                <div class="form-group inline-options">
+                    <label>관심 분야 (중복 선택 가능)</label>
+                    <label><input type="checkbox" name="interest" value="design"> UI/UX 디자인</label>
+                    <label><input type="checkbox" name="interest" value="web"> 웹프레임워크</label>
+                    <label><input type="checkbox" name="interest" value="ai"> AI 소프트웨어</label>
+                </div>
+
+                <div class="form-group">
+                    <label for="grade">학년 선택</label>
+                    <select id="grade" name="grade">
+                        <option value="1">1학년</option>
+                        <option value="2">2학년</option>
+                        <option value="3" selected>3학년</option>
+                        <option value="4">4학년</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="intro">가입 인사말</label>
+                    <textarea id="intro" name="intro" rows="3" placeholder="방명록이나 간단한 인사말을 남겨주세요."></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">가입하기</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        © 2026 김소명 (2405007). All rights reserved.
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
